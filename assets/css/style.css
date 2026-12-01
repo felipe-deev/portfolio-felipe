@@ -75,3 +75,17 @@ footer{padding:20px max(5vw,16px);font-size:13px;color:var(--mute);text-align:ce
 :root[data-theme=dark] .theme .sun{display:block}:root[data-theme=dark] .theme .moon{display:none}
 
 
+
+/* projetos detalhados */
+.proj-intro{margin:-12px 0 22px}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 28px;margin-bottom:18px}
+.proj-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;flex-wrap:wrap;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:18px}
+.proj-head h3{margin:0;font-size:21px}
+.proj-head .tags{margin:0;padding:0;justify-content:flex-end}
+.proj-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,1.1fr);gap:28px}
+.proj-body h4{font-size:15px;margin:0 0 8px;color:var(--ink)}
+.proj-body p{margin:0;color:var(--mute);font-size:15.5px}
+.proj-body ul{margin:0;padding-left:18px;color:var(--mute);font-size:15.5px}
+.proj-body li{margin-bottom:5px}
+.proj-body b{color:var(--ink);font-weight:600}
+@media (max-width:900px){.proj-body{grid-template-columns:minmax(0,1fr);gap:16px}.proj-head .tags{justify-content:flex-start}}

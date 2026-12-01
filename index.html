@@ -46,41 +46,51 @@
 
 <section id="projetos" class="band"><div class="wrap">
   <h2>Projetos</h2>
-
-  <article class="feature">
-    <div>
-      <div class="kicker">Projeto em destaque</div>
-      <h3>StockFix – Estoque, compras e vendas</h3>
-      <p class="mute">Sistema com cara de ERP para pequenos negócios que compram no atacado e revendem em partes na Shopee, no Mercado Livre e no TikTok Shop. Feito por etapas, com testes em cada uma.</p>
-    </div>
-    <div>
-      <ul>
-        <li>Cadastro de produtos e fornecedores</li>
-        <li>Recebimento de compras com custo médio</li>
-        <li>Separação de caixas em pacotes e etiquetas com código de barras</li>
-        <li>Vendas e pedidos com baixa de estoque</li>
-      </ul>
+  <p class="mute proj-intro">Projetos que planejei e desenvolvi do zero. O código é privado e pode ser apresentado em entrevista.</p>
+  <article class="proj">
+    <header class="proj-head">
+      <div><div class="kicker">Projeto em destaque · Web e mobile</div><h3>StockFix – Estoque, compras e vendas</h3></div>
       <div class="tags"><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">Supabase</span><span class="tag">PostgreSQL</span><span class="tag">Expo</span></div>
+    </header>
+    <div class="proj-body">
+      <div><h4>O desafio</h4><p>Um pequeno negócio compra parafusos em caixas fechadas, separa em pacotes e revende na Shopee, no Mercado Livre e no TikTok Shop. Controlar esse estoque à mão gerava erros e falta de produto.</p></div>
+      <div><h4>O que faz</h4><ul><li>Cadastro de produtos e fornecedores</li><li>Recebimento de compras com cálculo de custo médio</li><li>Separação de caixas em pacotes, com etiqueta e código de barras</li><li>Leitura de QR Code e código de barras pela câmera do celular</li><li>Vendas e pedidos com baixa automática de estoque</li><li>Dashboard com a visão geral do negócio</li></ul></div>
+      <div><h4>Como foi feito</h4><ul><li>Interface web em <b>Next.js</b> e <b>React</b>, com cara de ERP</li><li>Banco de dados <b>PostgreSQL</b> no <b>Supabase</b>, com login de usuário</li><li>App mobile com <b>Expo</b> para usar a câmera do celular</li><li>Desenvolvido por etapas, testando cada módulo antes do próximo</li><li>Código versionado com <b>Git</b> e <b>GitHub</b></li></ul></div>
     </div>
   </article>
-
-  <div class="cards">
-    <article class="card">
-      <h3>Otimizador PC</h3>
-      <p>Aplicativo para Windows que deixa o computador mais rápido, removendo apps e itens desnecessários.</p>
+  <article class="proj">
+    <header class="proj-head">
+      <div><div class="kicker">Desktop · Windows</div><h3>VOLT PC – Otimizador para Windows</h3></div>
       <div class="tags"><span class="tag new">Novo</span><span class="tag">Electron</span><span class="tag">JavaScript</span><span class="tag">Node.js</span></div>
-    </article>
-    <article class="card">
-      <h3>Assistente de voz desktop</h3>
-      <p>Aplicação desktop com comandos por voz, voz sintetizada e avatar 3D.</p>
-      <div class="tags"><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">Electron</span></div>
-    </article>
-    <article class="card">
-      <h3>Agendamento para barbearia</h3>
-      <p>Site de agendamento e plataformas SaaS com login de usuários e painel administrativo.</p>
+    </header>
+    <div class="proj-body">
+      <div><h4>O desafio</h4><p>Computadores com Windows ficam lentos com o tempo, cheios de programas e processos desnecessários, e o usuário nem sempre sabe o que está pesando.</p></div>
+      <div><h4>O que faz</h4><ul><li>Índice de saúde do computador, de 0 a 100</li><li>Monitoramento em tempo real de processador, memória, placa de vídeo e disco</li><li>Gráfico ao vivo do uso do sistema</li><li>Análise que sugere apps para remover ou revisar</li><li>Nada é alterado sem a confirmação do usuário</li></ul></div>
+      <div><h4>Como foi feito</h4><ul><li>App desktop com <b>Electron</b> (HTML, CSS e JavaScript)</li><li><b>Node.js</b> para ler as informações do sistema</li><li>Atualizado para o <b>Electron 42</b>, com testes antes de publicar</li><li>Código versionado com <b>Git</b> e <b>GitHub</b></li></ul></div>
+    </div>
+  </article>
+  <article class="proj">
+    <header class="proj-head">
+      <div><div class="kicker">Desktop · Inteligência artificial</div><h3>Assistente de voz desktop</h3></div>
+      <div class="tags"><span class="tag">Electron</span><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">APIs de IA</span></div>
+    </header>
+    <div class="proj-body">
+      <div><h4>O desafio</h4><p>Ter um assistente pessoal no computador que entende comandos de voz e responde com naturalidade, sem depender de um único serviço de IA.</p></div>
+      <div><h4>O que faz</h4><ul><li>Comandos por voz</li><li>Respostas com voz sintetizada personalizada</li><li>Avatar 3D holográfico, em modo painel e flutuante</li><li>Escolha entre vários provedores de IA na nuvem</li></ul></div>
+      <div><h4>Como foi feito</h4><ul><li>Aplicação desktop com <b>Electron</b> e <b>Node.js</b></li><li>Integração com <b>APIs de modelos de linguagem (LLMs)</b> de vários provedores, com troca manual entre eles</li><li>Síntese de voz por <b>API</b>, independente do provedor de IA</li><li>Avatar 3D renderizado na própria interface</li></ul></div>
+    </div>
+  </article>
+  <article class="proj">
+    <header class="proj-head">
+      <div><div class="kicker">Web · SaaS</div><h3>Agendamento para barbearia</h3></div>
       <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">MySQL</span></div>
-    </article>
-  </div>
+    </header>
+    <div class="proj-body">
+      <div><h4>O desafio</h4><p>Barbearias costumam marcar horários por mensagem, o que gera confusão e horários em conflito.</p></div>
+      <div><h4>O que faz</h4><ul><li>Agendamento de horários online pelo cliente</li><li>Login de usuários</li><li>Painel administrativo para gerenciar a agenda</li><li>Base reaproveitável para outras plataformas SaaS</li></ul></div>
+      <div><h4>Como foi feito</h4><ul><li>Interface em <b>HTML</b>, <b>CSS</b> e <b>JavaScript</b></li><li>Banco de dados <b>MySQL</b> para usuários e agendamentos</li><li>Separação entre área do cliente e área administrativa</li></ul></div>
+    </div>
+  </article>
 </div></section>
 
 <section id="competencias" class="band tight"><div class="wrap">
